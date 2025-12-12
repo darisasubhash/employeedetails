@@ -8,6 +8,7 @@ public class Main {
         AddressBook ad=new AddressBook();
         ad.addNewContact();
         ad.editDetails(AddressBook.contactlist);
+        ad.deleteUser(AddressBook.contactlist);
 
     }
 }

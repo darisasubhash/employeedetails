@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.Scanner;
 
 public class AddressBook {
@@ -55,5 +56,22 @@ public class AddressBook {
             }
         }
 
+    }
+    public void deleteUser(ArrayList<Contact> contactlist){
+        Scanner scan=new Scanner(System.in);
+        System.out.println("Enter the firstname");
+        String firstname=scan.next();
+        Iterator<Contact> iterator=contactlist.iterator();
+        while(iterator.hasNext()){
+            Contact con=iterator.next();
+            if(con.getFirstname().equalsIgnoreCase(firstname))
+            {
+                iterator.remove();
+                System.out.println("Successfully deleted");
+            }
+            else{
+                System.out.println("User is not present");
+            }
+        }
     }
 }
